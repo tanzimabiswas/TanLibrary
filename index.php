@@ -5,6 +5,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Website</title>
+
+
+    <script type="module">
+    import { supabase } from './js/supabase.js';
+    import { requireLogin, logout } from './js/auth.js';
+
+    const user = await requireLogin();
+
+    import { monitorSession } from './js/session.js';
+
+monitorSession((event, user) => {
+    console.log('Auth event:', event);
+
+    if (user) {
+        console.log('Logged in:', user.email);
+    } else {
+        console.log('Not logged in');
+    }
+});
+</script>
 </head>
 <body>
     <a href="login.php">Login</a>

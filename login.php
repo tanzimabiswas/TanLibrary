@@ -5,6 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
+
+    <script type="module">
+    import { supabase } from './js/supabase.js';
+    import { requireLogin, logout } from './js/auth.js';
+
+    const user = await requireLogin();
+
+    // Your remaining account code
+</script>
 </head>
 <body>
 

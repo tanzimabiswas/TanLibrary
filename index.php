@@ -7,7 +7,9 @@
     <title>My Website</title>
 </head>
 <body>
-
+    <a href="login.php">Login</a>
+<a href="signup.php">Sign Up</a>
+<a href="account.php">My Account</a>
     <h1>Welcome</h1>
 
     <div id="auth-status">Checking login...</div>
